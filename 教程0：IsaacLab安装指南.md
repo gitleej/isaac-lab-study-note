@@ -19,7 +19,7 @@
    
    [Linux x64 (AMD64/EM64T) Display Driver 580.65.06 | Linux 64-bit](https://uk.download.nvidia.com/XFree86/Linux-x86_64/580.65.06/NVIDIA-Linux-x86_64-580.65.06.run)
 2. 打开[Isaac Sim下载链接](https://docs.isaacsim.omniverse.nvidia.com/5.0.0/installation/download.html)，下载Linux版本Isaac Sim独立安装包、Isaac Sim运行环境检查工具和完整资产；
-   ![alt text](IsaacLab安装指南/image.png)
+   ![alt text](教程0：IsaacLab安装指南/image.png)
    下载完成后，将有如下文件
    ```shell
    # Isaac Sim 独立安装包
@@ -50,7 +50,7 @@
    nvidia-smi
    ```
    显示如下内容即安装成功
-   ![alt text](IsaacLab安装指南/image-1.png)
+   ![alt text](教程0：IsaacLab安装指南/image-1.png)
 
 # 3.检查主机是否支持Isaac Sim运行
 1. 打开终端
@@ -66,7 +66,7 @@
    ./omni.isaac.sim.compatibility_check.sh
    ```
 
-   ![image-20260205145619602](/home/tk/Documents/isaac-lab-study-note/IsaacLab安装指南/image-20260205145619602.png)
+   ![image-20260205145619602](/home/tk/Documents/isaac-lab-study-note/教程0：IsaacLab安装指南/image-20260205145619602.png)
 
    其中绿色（优秀）、浅绿色（良好）、橙色（足够，建议增加）和红色（不足/不支持）。
 
@@ -89,7 +89,7 @@
 
    重新运行检查工具即可看到已修改为Performance。
 
-   ![image-20260205150755714](/home/tk/Documents/isaac-lab-study-note/IsaacLab安装指南/image-20260205150755714.png)
+   ![image-20260205150755714](/home/tk/Documents/isaac-lab-study-note/教程0：IsaacLab安装指南/image-20260205150755714.png)
 
 # 4. 安装Isaac Sim
 
@@ -119,15 +119,15 @@
    ./isaac-sim.selector.sh
    ```
 
-   ![image-20260304084238349](/home/tk/Documents/isaac-lab-study-note/IsaacLab安装指南/image-20260304084238349.png)
+   ![image-20260304084238349](/home/tk/Documents/isaac-lab-study-note/教程0：IsaacLab安装指南/image-20260304084238349.png)
 
 5. 点击START运行选中的Isaac App，等待Isaac Sim初始化完成，预计需要5-10分钟。
 
-   ![image-20260304084423715](/home/tk/Documents/isaac-lab-study-note/IsaacLab安装指南/image-20260304084423715.png)
+   ![image-20260304084423715](/home/tk/Documents/isaac-lab-study-note/教程0：IsaacLab安装指南/image-20260304084423715.png)
 
 6. 如命令行没出现任何报错，即安装成功。
 
-   ![image-20260304084441600](/home/tk/Documents/isaac-lab-study-note/IsaacLab安装指南/image-20260304084441600.png)
+   ![image-20260304084441600](/home/tk/Documents/isaac-lab-study-note/教程0：IsaacLab安装指南/image-20260304084441600.png)
 
 7. 设置环境变量
 
@@ -189,7 +189,7 @@
 
    如果出现如下窗口，且命令窗口无报错，即安装成功。
 
-   ![image-20260306170444894](/home/tk/Documents/isaac-lab-study-note/IsaacLab安装指南/image-20260306170444894.png)
+   ![image-20260306170444894](/home/tk/Documents/isaac-lab-study-note/教程0：IsaacLab安装指南/image-20260306170444894.png)
 
 6. 测试训练
 
@@ -198,4 +198,8 @@
    # 使用--headless 参数时，不显示UI，训练更快。
    ```
 
-   
+
+# 6 安装ROS2
+
+> 由于系统为Ubuntu24.04，所以只能安装ROS2 Jazzy
+
