@@ -204,3 +204,14 @@
 
 > 由于系统为Ubuntu24.04，所以只能安装ROS2 Jazzy
 
+
+
+# 附：Isaac-Sim网盘下载链接
+
+Isaac-Sim
+https://www.alipan.com/s/4yzzuUk14wS
+提取码: gs50
+点击链接保存，或者复制本段内容，打开「阿里云盘」APP ，无需下载极速在线查看，视频原画倍速播放。
+
+![image-20260408092445754](./教程0：IsaacLab安装指南/image-20260408092445754.png)
+
