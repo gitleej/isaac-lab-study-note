@@ -142,7 +142,75 @@
 
 
 
-# 5. 安装Isaac Lab
+# 5. 配置Isaac Sim Assets
+
+> 参考：[Setup Tips->Assets](https://docs.isaacsim.omniverse.nvidia.com/5.0.0/installation/install_faq.html#setup-tips)
+
+1. 在Home目录创建isaacsim_assets文件夹。
+
+   ```bash
+   mkdir ~/isaacsim_assets
+   ```
+
+2. 将Isaac Sim Assets解压到isaacsim_assets文件夹。
+
+   ```bash
+   cd path/to/isaac-sim-assets-complete-5.0.0.zip.001
+   cat isaac-sim-assets-complete-5.0.0.zip.001 isaac-sim-assets-complete-5.0.0.zip.002 isaac-sim-assets-complete-5.0.0.zip.003 > isaac-sim-assets-complete-5.0.0.zip
+   unzip "isaac-sim-assets-complete-5.0.0.zip" -d ~/isaacsim_assets
+   ```
+
+3. 编辑isaacsim.exp.base.kit
+
+   ```bash
+   cd ~/isaacsim/apps
+   vim isaacsim.exp.base.kit
+   ```
+
+   将下列内容粘贴到文件中
+
+   ```
+   [settings]
+   persistent.isaac.asset_root.default = "/home/<username>/isaacsim_assets/Assets/Isaac/5.0"
+   
+   exts."isaacsim.asset.browser".folders = [
+       "/home/<username>/isaacsim_assets/Assets/Isaac/5.0/Isaac/Robots",
+       "/home/<username>/isaacsim_assets/Assets/Isaac/5.0/Isaac/People",
+       "/home/<username>/isaacsim_assets/Assets/Isaac/5.0/Isaac/IsaacLab",
+       "/home/<username>/isaacsim_assets/Assets/Isaac/5.0/Isaac/Props",
+       "/home/<username>/isaacsim_assets/Assets/Isaac/5.0/Isaac/Environments",
+       "/home/<username>/isaacsim_assets/Assets/Isaac/5.0/Isaac/Materials",
+       "/home/<username>/isaacsim_assets/Assets/Isaac/5.0/Isaac/Samples",
+       "/home/<username>/isaacsim_assets/Assets/Isaac/5.0/Isaac/Sensors",
+   ]
+   
+   exts."isaacsim.gui.content_browser".folders = [
+       "/home/<username>/isaacsim_assets/Assets/Isaac/5.0/Isaac/Robots",
+       "/home/<username>/isaacsim_assets/Assets/Isaac/5.0/Isaac/People",
+       "/home/<username>/isaacsim_assets/Assets/Isaac/5.0/Isaac/IsaacLab",
+       "/home/<username>/isaacsim_assets/Assets/Isaac/5.0/Isaac/Props",
+       "/home/<username>/isaacsim_assets/Assets/Isaac/5.0/Isaac/Environments",
+       "/home/<username>/isaacsim_assets/Assets/Isaac/5.0/Isaac/Materials",
+       "/home/<username>/isaacsim_assets/Assets/Isaac/5.0/Isaac/Samples",
+       "/home/<username>/isaacsim_assets/Assets/Isaac/5.0/Isaac/Sensors",
+   ]
+   ```
+
+   将上面的`<username>`替换为实际的用户名，保存退出即可。
+
+4. 或者使用以下命令运行Isaac Sim使用本地资产。
+
+   ```bash
+   ./isaac-sim.sh --/persistent/isaac/asset_root/default="/home/<username>/isaacsim_assets/Assets/Isaac/5.0"
+   ```
+
+   `<username>`根据实际情况修改。
+
+5. 在Isaac Sim App的菜单栏选择Window->Browsers->Isaac Sim Assets，即可在Isaac Sim Assets窗口查看到本地资产。
+
+   ![image-20260409112917263](./教程0：IsaacLab安装指南/image-20260409112917263.png)
+
+# 6. 安装Isaac Lab
 
 1. 克隆IsaacLab仓库
 
@@ -204,7 +272,7 @@
 
 > 由于系统为Ubuntu24.04，所以只能安装ROS2 Jazzy
 
-
+参考官网教程安装：[ROS2 Jazzy Ubuntu安装步骤](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html#ubuntu-deb-packages)
 
 # 附：Isaac-Sim网盘下载链接
 
